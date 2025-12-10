@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Portfolio — Copywriter • AI Engineer • Marketing Strategist</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Inter:wght@300;400;500;600&family=IBM+Plex+Mono:wght@300;400&display=swap" rel="stylesheet">
+
+<style>
+/* ----------------------------------------------------
+   GLOBAL STYLES & RESETS
+---------------------------------------------------- */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: 'Inter', sans-serif;
+  background: #ffffff;
+  color: #111;
+  line-height: 1.65;
+}
+
+/* Layout */
+.container {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 100px;
+}
+.section { padding: 140px 0; }
+
+/* Typography */
+h1, h2, h3, h4 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 500;
+  letter-spacing: -0.5px;
+}
+h1 { font-size: clamp(54px, 8vw, 110px); line-height: 1.1; margin-bottom: 32px; }
+h2 { font-size: clamp(36px, 6vw, 72px); margin-bottom: 40px; }
+h3 { font-size: 32px; margin-bottom: 24px; }
+
+p { font-size: 18px; margin-bottom: 24px; }
+
+.tag {
+  font-size: 12px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #4A5568;
+}
+
+/* Quote */
+.pull-quote {
+  font-family: 'Playfair Display', serif;
+  font-size: 48px;
+  margin: 80px 0;
+  max-width: 900px;
+}
+
+/* Links */
+a {
+  color: #111;
+  text-decoration: none;
+  position: relative;
+}
+
+a::after {
+  content: "";
+  position: absolute;
+  left: 0; bottom: -1px;
+  width: 0%; height: 1px;
+  background: #4A5568;
+  transition: width 0.3s ease;
+}
+a:hover::after { width: 100%; }
+
+/* Buttons */
+.btn {
+  font-size: 16px;
+  padding: 6px 0;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+.btn.arrow::after {
+  content: "→";
+  margin-left: 12px;
+  transition: margin 0.3s ease;
+}
+.btn.arrow:hover::after { margin-left: 18px; }
+
+/* Header */
+header {
+  width: 100%;
+  padding: 40px 100px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  background: white;
+  top: 0;
+  z-index: 10;
+  border-bottom: 1px solid #eee;
+}
+nav a { margin: 0 24px; }
+
+/* Footer */
+footer {
+  padding: 60px 100px;
+  font-size: 14px;
+  border-top: 1px solid #eee;
+  text-align: left;
+}
+
+/* Cards */
+.project-card {
+  border-top: 1px solid #eee;
+  padding: 60px 0;
+  transition: opacity 0.3s ease;
+}
+.project-card:hover { opacity: 0.7; }
+.project-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 42px;
+  margin-bottom: 8px;
+}
+
+/* Code Block */
+.code-block {
+  font-family: "IBM Plex Mono", monospace;
+  background: #f6f6f6;
+  padding: 24px;
+  border-left: 3px solid #4A5568;
+  margin: 40px 0;
+  font-size: 14px;
+  overflow-x: auto;
+}
+
+/* Fade-In */
+.fade-in { opacity: 0; transform: translateY(20px); transition: opacity .8s ease, transform .8s ease; }
+.fade-in.visible { opacity: 1; transform: translateY(0); }
+
+/* Layout Helpers */
+.two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+}
+.three-col {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 60px;
+}
+
+/* Responsive */
+@media(max-width: 900px) {
+  .container { padding: 0 40px; }
+  header { padding: 30px 40px; }
+  .two-col, .three-col { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+
+<body>
+
+<!-- ----------------------------------------------------
+     HEADER
+---------------------------------------------------- -->
+<header>
+  <div class="logo"><a href="#home">Manny Vic</a></div>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#portfolio">Work</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- ----------------------------------------------------
+     HOME PAGE
+---------------------------------------------------- -->
+<section id="home" class="section fade-in">
+  <div class="container">
+    <h1>I write, engineer, and<br>strategize ideas that<br>move markets.</h1>
+    <p class="tag">Copywriter • AI Engineer • Marketing Strategist</p>
+  </div>
+</section>
+
+<section class="section fade-in">
+  <div class="container">
+    <h2>What I Do</h2>
+    <div class="three-col">
+      <div>
+        <h3>Copywriting</h3>
+        <p>Conversion-focused messaging built with narrative clarity and human psychology.</p>
+      </div>
+      <div>
+        <h3>AI Engineering</h3>
+        <p>Custom LLM systems, fine-tuning, automation, and intelligent content pipelines.</p>
+      </div>
+      <div>
+        <h3>Marketing Strategy</h3>
+        <p>Positioning, audience research, GTM strategy, and creative direction grounded in data.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section fade-in">
+  <div class="container">
+    <h2>Featured Projects</h2>
+    <a class="project-card" href="#case-study">
+      <div class="project-title">SaaS Messaging Overhaul</div>
+      <p>Rebuilt narrative → +21% paid conversions.</p>
+    </a>
+
+    <a class="project-card" href="#case-study">
+      <div class="project-title">Custom LLM Workflow</div>
+      <p>Cut content ops time by 28% via fine-tuned LLM.</p>
+    </a>
+  </div>
+</section>
+
+<section class="section fade-in">
+  <div class="container">
+    <h2>Results</h2>
+    <p>• +41% SaaS conversion lift<br>• 3× engagement for tech publisher<br>• 68% workflow automation efficiency</p>
+  </div>
+</section>
+
+<section class="section fade-in">
+  <div class="container">
+    <div class="pull-quote">“One of the rare minds that moves effortlessly between language, algorithms, and strategy.”</div>
+  </div>
+</section>
+
+<!-- ----------------------------------------------------
+     ABOUT PAGE
+---------------------------------------------------- -->
+<section id="about" class="section fade-in">
+  <div class="container two-col">
+    <div><img src="https://i.pinimg.com/736x/8f/9d/c9/8f9dc9e74ff16d035d7e85f3cf890ea3.jpg" alt="Portrait" style="width:100%;"></div>
+    <div>
+      <h2>About</h2>
+      <p>I operate at the intersection of language, logic, and business impact. My work combines editorial-level writing, technical AI engineering, and data-driven marketing strategy.</p>
+
+      <div class="pull-quote">“Writing is the user interface of thinking — and engineering is the system behind it.”</div>
+
+      <h3>Skills</h3>
+      <p><strong>Copywriting:</strong> Messaging architecture, narrative strategy, conversion copy, editorial content.</p>
+      <p><strong>AI/ML Engineering:</strong> LLM fine-tuning, semantic search, embeddings, automation, data pipelines.</p>
+      <p><strong>Marketing Strategy:</strong> Positioning, segmentation, GTM design, funnel optimization, analytics.</p>
+
+      <h3>Experience</h3>
+      <p>• 2024–2025 — Independent Strategist & AI Engineer<br>
+         • 2022–2024 — Copywriter (SaaS & Tech)<br>
+         • 2020–2022 — Marketing Strategist, B2B Growth</p>
+    </div>
+  </div>
+</section>
+
+<!-- ----------------------------------------------------
+     SERVICES PAGE
+---------------------------------------------------- -->
+<section id="services" class="section fade-in">
+  <div class="container">
+    <h2>Services</h2>
+
+    <h3>Conversion Copywriting</h3>
+    <p>Messaging that captures attention, builds trust, and drives action.</p>
+    <p><strong>Deliverables:</strong> Landing pages, product pages, email sequences, brand messaging.</p>
+
+    <h3>AI Automation & LLM Engineering</h3>
+    <p>I design AI systems that scale expertise and eliminate repetitive work.</p>
+    <p><strong>Deliverables:</strong> Fine-tuned models, workflows, retrieval systems, content automation.</p>
+
+    <h3>Marketing Strategy & Positioning</h3>
+    <p>Strategic frameworks that reveal your core differentiation and accelerate growth.</p>
+    <p><strong>Deliverables:</strong> Positioning statements, GTM plans, funnel design, research insights.</p>
+  </div>
+</section>
+
+<!-- ----------------------------------------------------
+     PORTFOLIO LISTING
+---------------------------------------------------- -->
+<section id="portfolio" class="section fade-in">
+  <div class="container">
+    <h2>Portfolio</h2>
+
+    <a href="#case-study" class="project-card">
+      <div class="project-title">Tech SaaS Positioning</div>
+      <p>Shifted brand narrative → increased trial-to-paid by 29%.</p>
+    </a>
+
+    <a href="#case-study" class="project-card">
+      <div class="project-title">LLM Knowledge Engine</div>
+      <p>Transformed support workflow → saved 320 hours per month.</p>
+    </a>
+  </div>
+</section>
+
+<!-- ----------------------------------------------------
+     CASE STUDY TEMPLATE
+---------------------------------------------------- -->
+<section id="case-study" class="section fade-in">
+  <div class="container">
+    <h2>Case Study: SaaS Messaging Overhaul</h2>
+    <p class="tag">Software • B2B • Narrative Strategy</p>
+
+    <h3>Challenge</h3>
+    <p>The company struggled to articulate its product value simply and convincingly.</p>
+
+    <h3>Strategy & Approach</h3>
+    <p>I rebuilt the messaging from the ground up—clarifying audience pain points, repositioning the offer, and restructuring the landing page narrative.</p>
+
+    <h3>AI Component</h3>
+    <div class="code-block">
+<pre><code>
+model = FineTunedLLM("client-product-v4")
+output = model.generate("Rewrite core value prop concisely")
+</code></pre>
+    </div>
+
+    <h3>Final Deliverables</h3>
+    <p>• Landing page copy<br>• Product messaging architecture<br>• Email sequence</p>
+
+    <h3>Results</h3>
+    <p>31% conversion lift within 66 days.</p>
+  </div>
+</section>
+
+<!-- ----------------------------------------------------
+     CONTACT PAGE
+---------------------------------------------------- -->
+<section id="contact" class="section fade-in">
+  <div class="container">
+    <h2>Let’s build something worth talking about.</h2>
+    <form style="max-width:600px;">
+      <label>Name</label><br>
+      <input type="text" style="width:100%;padding:12px;margin:12px 0;border:1px solid #ddd;"><br>
+
+      <label>Email</label><br>
+      <input type="email" style="width:100%;padding:12px;margin:12px 0;border:1px solid #ddd;"><br>
+
+      <label>Message</label><br>
+      <textarea style="width:100%;padding:12px;height:160px;margin:12px 0;border:1px solid #ddd;"></textarea><br>
+
+      <button class="btn arrow" style="margin-top:12px;">Send Message</button>
+    </form>
+  </div>
+</section>
+
+<!-- ----------------------------------------------------
+     FOOTER
+---------------------------------------------------- -->
+<footer>
+  © Manny Vic — Copywriter • AI Engineer • Marketing Strategist
+</footer>
+
+<!-- ----------------------------------------------------
+     INTERSECTION OBSERVER FOR FADE-INS
+---------------------------------------------------- -->
+<script>
+const els = document.querySelectorAll('.fade-in');
+const obs = new IntersectionObserver((entries)=>{
+  entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('visible'); } });
+});
+els.forEach(el=>obs.observe(el));
+</script>
+
+</body>
+</html>
